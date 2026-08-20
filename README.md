@@ -1,4 +1,3 @@
-# IMDB-movies-data-analysis
 # IMDB Movies Analysis – SQL
 
 SQL-based data analysis project using IMDB movie and director datasets to explore movie performance, popularity, revenue, ratings, and director statistics.
