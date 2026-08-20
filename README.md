@@ -33,5 +33,4 @@ SQL-based data analysis project using IMDB movie and director datasets to explor
 
 ## Repository Contents
 
-- `PRSQL-01_IMDB_Movies.sql` – SQL queries used for analysis
-- `README.md` – Project documentation
+- `PRSQL-01_IMDB_Movies.sql` – SQL queries used for analysi
